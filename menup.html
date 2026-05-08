@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ageless</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='menu.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1 class="titulo">Agelees</h1>
+    <p class="subtitulo">Seu companheiro de cuidados e bem-estar</p>
+
+    <a href="{{ url_for('login', tipo='Idoso') }}">
+    <button class="btn btn-primary" id="btn-idoso">Sou Idoso</button>
+</a>
+
+<a href="{{ url_for('login', tipo='Responsável') }}">
+    <button class="btn btn-primary" id="btn-responsavel">Sou Responsável</button>
+</a>
+    
+
+    <div class="footer">
+      Versão Web • Feito com carinho para quem amamos
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='menu.js') }}"></script>
+</body>
+</html>

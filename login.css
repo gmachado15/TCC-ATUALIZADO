@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(to bottom, #FFFFFF, #F8FAFC);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2F3E5C;
+}
+
+.container {
+  text-align: center;
+  max-width: 420px;
+  padding: 40px 25px;
+  width: 100%;
+}
+
+.titulo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2F3E5C;
+  margin-bottom: 8px;
+}
+
+.subtitulo {
+  font-size: 18px;
+  color: #6B7A99;
+  margin-bottom: 40px;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+input {
+  padding: 14px 16px;
+  font-size: 15px;
+  border: 2px solid #D6DEEB;
+  border-radius: 12px;
+  background-color: white;
+  outline: none;
+  transition: border 0.3s;
+}
+
+input:focus {
+  border-color: #5B7DB1;
+}
+
+/* Estilo base para todos os botões */
+.btn {
+    width: 100%;       /* Ocupa toda a largura do container */
+    height: 55px;      /* Altura padrão igual aos inputs */
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 15px;  /* Espaçamento entre os elementos */
+    display: block;    /* Garante que ele se comporte como bloco */
+}
+
+/* Cor específica do botão Entrar (Azul Profissional) */
+.primary {
+    background-color: #6384B4; 
+    color: white;
+}
+
+.primary:hover {
+    background-color: #52719a;
+    transform: translateY(-2px); /* Efeito de levante ao passar o mouse */
+    box-shadow: 0 5px 15px rgba(99, 132, 180, 0.3);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+
+
+.success {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.success:hover {
+  background-color: #45A049;
+}
+
+.secondary {
+  background-color: #E5E7EB;
+  color: #2F3E5C;
+}
+
+.secondary:hover {
+  background-color: #D1D9E6;
+}
+#btn-cadastrar {
+    width: 100%;       /* Faz o botão ocupar toda a largura disponível */
+    padding: 10px;     /* Dá um respiro interno */
+    border-radius: 8px; /* Deixa as bordas arredondadas como os outros */
+    display: block;    /* Garante que ele se comporte como um bloco */
+    margin-top: 10px;  /* Espaço em relação ao botão de cima */
+}
+/* Garante que o link ocupe toda a largura */
+form a, .container a {
+    display: block;
+    width: 100%;
+    text-decoration: none;
+}
+
+/* Garante que o botão secundário siga o padrão */
+.secondary {
+    background-color: #E2E5E9; 
+    color: #4A5568;
+    width: 100%; /* Isso é fundamental */
+    height: 55px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+/* Garante a cor azul e o tamanho total */
+.btn.btn-primary {
+    background-color: #6384B4 !important; /* Cor azul das imagens de referência */
+    color: white !important;              /* Texto branco */
+    width: 100%;
+    height: 55px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.btn.btn-primary:hover {
+    background-color: #52719a !important;
+}

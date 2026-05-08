@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(to bottom, #FFFFFF, #F8FAFC);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2F3E5C;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 460px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.form-container {
+    padding: 50px 40px;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 35px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    height: 55px;
+    padding: 0 18px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.btn {
+    width: 100%;
+    height: 55px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 10px;
+}
+
+/* ... (mantenha o início igual até o .btn-primary) ... */
+
+.btn-primary {
+    /* Cor Azul do botão "Entrar" */
+    background-color: #6384B4; 
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #52719a; /* Um tom mais escuro para o efeito de hover */
+    transform: translateY(-2px);
+}
+
+.success { 
+    /* Cor Verde do botão "Criar Nova Conta" */
+    background-color: #38A85C !important; 
+    color: white !important;
+    border: none;
+}
+
+.success:hover {
+    background-color: #2d8a4a;
+}
+
+.btn-secondary {
+    /* Cor Cinza do botão "Voltar" */
+    background-color: #E2E5E9; 
+    color: #4A5568;
+    border: none;
+}
+
+.btn-secondary:hover {
+    background-color: #d1d5db;
+    color: #2d3748;
+}
+
+/* Para remover aquela linha azul (sublinhado) dos links que envolvem botões */
+a {
+    text-decoration: none;
+}
